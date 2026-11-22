@@ -2,33 +2,31 @@
 
 ### Estudante de Sistemas de Informação | Desenvolvimento de Software
 
-Sou estudante de **Sistemas de Informação na Unopar** e técnico em Manutenção e Suporte em Informática.
+Sou estudante de **Sistemas de Informação na Unopar**, com formação técnica em Manutenção e Suporte em Informática e experiência profissional em infraestrutura, redes, suporte técnico e atendimento ao público.
 
-Tenho experiência profissional em **infraestrutura de TI, redes de internet, manutenção de computadores, suporte técnico e atendimento ao público**.
+Atualmente, direciono minha trajetória para o **desenvolvimento de software**, construindo projetos com React, Next.js, TypeScript e PostgreSQL e aprofundando meus conhecimentos em arquitetura de sistemas, bancos de dados, autenticação e testes.
 
-Atualmente, estou direcionando minha trajetória para a área de **desenvolvimento de software**, aprofundando meus conhecimentos em programação, bancos de dados, desenvolvimento web, arquitetura de sistemas e qualidade de software.
+**Estou em busca de oportunidades de estágio em desenvolvimento de software**, nas quais possa contribuir com projetos reais, colaborar com equipes de tecnologia e continuar minha evolução profissional.
 
-Meu objetivo é construir soluções funcionais, compreender os fundamentos por trás das tecnologias e evoluir continuamente por meio de estudos e projetos práticos.
+**[LinkedIn](https://www.linkedin.com/in/vinicius-luz-7727a0255) | [E-mail](mailto:viniciuscruzst@gmail.com) | [Projetos](#projetos-em-destaque)**
 
 ---
 
 ## Tecnologias e ferramentas
 
-**Tecnologias utilizadas nos projetos**
+### Tecnologias utilizadas nos projetos
 
-- **Linguagens:** JavaScript, TypeScript e SQL
-- **Frontend:** React, Next.js, HTML, CSS e Tailwind CSS
+- **Linguagens:** TypeScript, JavaScript e SQL
+- **Frontend:** React, Next.js, HTML, CSS, Tailwind CSS e Vite
 - **Backend e dados:** Node.js, PostgreSQL e Better Auth
 - **Testes e qualidade:** Playwright, Vitest, ESLint e Lighthouse
 - **Ferramentas:** Git, GitHub, VS Code, npm e Linux
 
-**Tecnologias em estudo**
+### Tecnologias em estudo
 
-- C
-- Python
-- Java
-- PHP
-- Modelagem de bancos de dados e MySQL
+C, Python, Java, PHP, modelagem de bancos de dados e MySQL.
+
+A distinção entre tecnologias utilizadas e tecnologias em estudo reflete meu estágio atual de aprendizado.
 
 ---
 
@@ -36,83 +34,89 @@ Meu objetivo é construir soluções funcionais, compreender os fundamentos por 
 
 ### KURIO — NFT Marketplace
 
-[Repositório](https://github.com/vinicius-santos-luz/jungle-nft-marketplace) | [Demonstração online](https://jungle-nft-marketplace-seven.vercel.app)
+**React · TypeScript · Vite · Playwright · MSW**
 
-Aplicação web desenvolvida com **React, TypeScript e Vite**, baseada em um desafio público de frontend.
+[Repositório no GitHub](https://github.com/vinicius-santos-luz/jungle-nft-marketplace) | [Demonstração online](https://jungle-nft-marketplace-seven.vercel.app)
 
-O projeto implementa uma experiência simulada de marketplace, incluindo:
+Aplicação web demonstrativa de marketplace NFT, desenvolvida a partir de um desafio público de frontend.
 
-- Catálogo com pesquisa, filtros e ordenação
-- Cadastro e autenticação simulados
-- Carrinho de compras e checkout fictício
-- Gerenciamento de favoritos e perfil
-- Simulação de atualizações em tempo real
-- Testes automatizados com Playwright
-- Auditorias de desempenho e documentação arquitetural
+**Funcionalidades e práticas:**
 
-**Destaques técnicos:** 28 testes end-to-end documentados como aprovados localmente e utilização de MSW para simulação de APIs.
+- Catálogo de produtos com pesquisa, filtros e ordenação.
+- Autenticação simulada e gerenciamento de perfil.
+- Carrinho, favoritos e checkout fictício.
+- Simulação de APIs utilizando Mock Service Worker (MSW).
+- Testes end-to-end com Playwright.
+- Documentação arquitetural e auditorias de desempenho.
 
-*Projeto demonstrativo, sem transações financeiras ou integração blockchain reais.*
+**Evidência técnica:** 28 testes end-to-end documentados como aprovados no ambiente local.
 
-### RoutePay — Plataforma de pagamentos empresariais
+*Projeto demonstrativo. Não realiza transações financeiras nem operações blockchain reais.*
 
-[Repositório](https://github.com/vinicius-santos-luz/routepay)
+### RoutePay — Enterprise Payments Platform
 
-Projeto em desenvolvimento voltado à construção de uma plataforma empresarial de pagamentos com stablecoins.
+**Next.js · TypeScript · PostgreSQL · Better Auth · Vitest**
 
-A arquitetura utiliza **Next.js, TypeScript, PostgreSQL e Better Auth**, com foco em modularidade, segurança e evolução incremental.
+[Repositório no GitHub](https://github.com/vinicius-santos-luz/routepay)
 
-Funcionalidades e práticas implementadas ou documentadas:
+Projeto de engenharia de software em desenvolvimento, voltado à construção de uma plataforma empresarial de pagamentos com stablecoins.
 
-- Autenticação com Google OAuth
-- Gerenciamento inicial de organizações
-- Persistência em PostgreSQL
-- Controle de acesso e isolamento de dados
-- Migrations versionadas
-- Testes unitários e de integração
-- Separação de responsabilidades entre módulos
+A implementação atual concentra-se na fundação da aplicação, com arquitetura de monólito modular, autenticação e gerenciamento inicial de organizações.
 
-**Destaque técnico:** 52 cenários de integração com PostgreSQL documentados como aprovados no ambiente local de testes.
+**Funcionalidades e práticas:**
 
-*Projeto em desenvolvimento. A execução de pagamentos e as integrações blockchain ainda não foram implementadas.*
+- Autenticação com Google OAuth e Better Auth.
+- Dashboard protegido por sessão autenticada.
+- Criação, listagem e consulta de organizações.
+- Persistência e integridade de dados em PostgreSQL.
+- Autorização no servidor e políticas Row-Level Security (RLS).
+- Separação de credenciais da aplicação e das migrations.
+- Testes unitários e de integração com PostgreSQL.
 
----
+**Evidência técnica:** 52 cenários de integração PostgreSQL documentados como aprovados no ambiente local de testes.
 
-## Formação e desenvolvimento profissional
-
-**Bacharelado em Sistemas de Informação — Unopar**
-
-Em andamento desde 2026.
-
-**Formação técnica em Manutenção e Suporte em Informática**
-
-Conhecimentos e experiência em infraestrutura, redes, manutenção de computadores e suporte técnico.
-
-**Áreas de interesse**
-
-- Desenvolvimento de software
-- Engenharia de software
-- Desenvolvimento web
-- Bancos de dados
-- Arquitetura de sistemas
-- Testes e qualidade de software
+*Projeto em desenvolvimento. Pagamentos reais, integração com Solana e MultiHopper e ambiente de produção ainda não foram implementados.*
 
 ---
 
-## O que estou buscando
+## Formação e trajetória profissional
 
-Estou construindo meu portfólio e buscando **oportunidades de estágio em Tecnologia da Informação, especialmente em desenvolvimento de software**.
+### Bacharelado em Sistemas de Informação — Unopar
 
-Tenho interesse em participar de projetos nos quais possa aplicar meus conhecimentos, colaborar com equipes de tecnologia e continuar evoluindo profissionalmente.
+**Em andamento desde 2026**
+
+Formação acadêmica com estudos em programação, lógica computacional, estruturas de dados, modelagem de bancos de dados e fundamentos de sistemas de informação.
+
+### Formação técnica em Manutenção e Suporte em Informática
+
+Experiência profissional em infraestrutura de TI, redes, manutenção de computadores, suporte técnico e atendimento ao público.
+
+Essa trajetória contribuiu para o desenvolvimento de competências como resolução de problemas, diagnóstico técnico, comunicação com usuários e compreensão de ambientes computacionais.
+
+Atualmente, aplico essa base ao desenvolvimento de software, com atenção à organização do código, à qualidade e à documentação técnica.
+
+---
+
+## Objetivos profissionais
+
+Busco oportunidades de **estágio em desenvolvimento de software**, especialmente em atividades relacionadas a:
+
+- Desenvolvimento frontend e full-stack.
+- Engenharia e arquitetura de software.
+- Desenvolvimento de aplicações web.
+- Bancos de dados e integração de sistemas.
+- Testes automatizados e qualidade de software.
+
+Tenho interesse em ambientes que valorizem aprendizado contínuo, colaboração, boas práticas de engenharia e evolução incremental de produtos.
 
 ---
 
 ## Contato
 
 - **LinkedIn:** [Vinicius Luz](https://www.linkedin.com/in/vinicius-luz-7727a0255)
-- **E-mail:** viniciuscruzst@gmail.com
+- **E-mail:** [viniciuscruzst@gmail.com](mailto:viniciuscruzst@gmail.com)
 - **GitHub:** [vinicius-santos-luz](https://github.com/vinicius-santos-luz)
 
 ---
 
-*Aprendendo, desenvolvendo e documentando minha evolução na tecnologia.*
+*Aprendendo, desenvolvendo e documentando minha evolução em engenharia de software.*
