@@ -2,7 +2,7 @@
 
 ### Estudante de Sistemas de Informação | Desenvolvimento de Software
 
-Sou estudante de **Sistemas de Informação na Unopar**, com formação técnica em Manutenção e Suporte em Informática e experiência profissional em infraestrutura, redes, suporte técnico e atendimento ao público.
+Sou estudante de **Sistemas de Informação na Universidade Pitágoras Anhanguera**, com formação técnica em Manutenção e Suporte em Informática e experiência profissional em infraestrutura, redes, suporte técnico e atendimento ao público.
 
 Atualmente, direciono minha trajetória para o **desenvolvimento de software**, construindo projetos com React, Next.js, TypeScript e PostgreSQL e aprofundando meus conhecimentos em arquitetura de sistemas, bancos de dados, autenticação e testes.
 
@@ -81,7 +81,7 @@ A implementação atual concentra-se na fundação da aplicação, com arquitetu
 
 ## Formação e trajetória profissional
 
-### Bacharelado em Sistemas de Informação — Unopar
+### Bacharelado em Sistemas de Informação — Universidade Pitágoras Anhanguera
 
 **Em andamento desde 2026**
 
