@@ -49,7 +49,7 @@ Aplicação web demonstrativa de marketplace NFT, desenvolvida a partir de um de
 - Testes end-to-end com Playwright.
 - Documentação arquitetural e auditorias de desempenho.
 
-**Evidência técnica:** 28 testes end-to-end documentados como aprovados no ambiente local.
+**Evidência técnica (21/12/2026):** 34 testes end-to-end aprovados no GitHub Actions, com lint, typecheck, build e auditorias npm completa e de produção aprovados (zero vulnerabilidades reportadas na execução). [Consultar CI](https://github.com/vinicius-santos-luz/jungle-nft-marketplace/actions/runs/50869621034).
 
 *Projeto demonstrativo. Não realiza transações financeiras nem operações blockchain reais.*
 
@@ -61,19 +61,23 @@ Aplicação web demonstrativa de marketplace NFT, desenvolvida a partir de um de
 
 Projeto de engenharia de software em desenvolvimento, voltado à construção de uma plataforma empresarial de pagamentos com stablecoins.
 
-A implementação atual concentra-se na fundação da aplicação, com arquitetura de monólito modular, autenticação e gerenciamento inicial de organizações.
+A implementação atual concentra-se na fundação da aplicação, com arquitetura de monólito modular, autenticação, gerenciamento de organizações e preparação dos recursos de membros e convites.
 
 **Funcionalidades e práticas:**
 
 - Autenticação com Google OAuth e Better Auth.
 - Dashboard protegido por sessão autenticada.
 - Criação, listagem e consulta de organizações.
+- Preparação da listagem de membros e da emissão, consulta e revogação de convites; aceite bloqueado até existir comprovação atual da titularidade do e-mail.
 - Persistência e integridade de dados em PostgreSQL.
 - Autorização no servidor e políticas Row-Level Security (RLS).
 - Separação de credenciais da aplicação e das migrations.
 - Testes unitários e de integração com PostgreSQL.
 
-**Evidência técnica:** 52 cenários de integração PostgreSQL documentados como aprovados no ambiente local de testes.
+**Evidências técnicas:**
+
+- **26/12/2026:** 766 testes unitários aprovados em 35 arquivos no GitHub Actions, com formatação, lint, typecheck, build e auditorias npm completa e de produção aprovados (zero vulnerabilidades reportadas na execução). [Consultar CI](https://github.com/vinicius-santos-luz/routepay/actions/runs/51904723946).
+- **21/12/2026:** 153 cenários e verificações de integração aprovados em PostgreSQL descartável, conforme [relatório técnico e limitações](https://github.com/vinicius-santos-luz/routepay/blob/main/docs/testing/final-validation-20261221.md). Essas verificações são separadas do CI e não representam validação de bancos permanentes.
 
 *Projeto em desenvolvimento. Pagamentos reais, integração com Solana e MultiHopper e ambiente de produção ainda não foram implementados.*
 
