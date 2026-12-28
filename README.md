@@ -1,68 +1,58 @@
 # Olá, eu sou o Vinícius Luz!
 
-**Estudante de Sistemas de Informação | Desenvolvimento de Software**
+Sou estudante de Sistemas de Informação na Universidade Anhanguera e tenho formação técnica em Suporte e Manutenção em Informática. Atualmente, direciono meus estudos ao desenvolvimento de software, com interesse em aplicações web, arquitetura e bancos de dados.
 
-Estudo Sistemas de Informação na Universidade Pitágoras Anhanguera e tenho formação técnica em Manutenção e Suporte em Informática. Minha trajetória inclui infraestrutura, redes, suporte técnico e atendimento ao público.
+---
 
-Atualmente, desenvolvo projetos de estudo com React, Next.js, TypeScript e PostgreSQL, com foco em aplicações web, bancos de dados, autenticação e testes.
+## Sobre mim:
 
-Estou em busca de uma oportunidade de **estágio em desenvolvimento de software**.
+- 💻 Desenvolvimento de aplicações web com React, Next.js e TypeScript.
+- 🗄️ Interesse em backend, bancos de dados relacionais, autenticação e controle de acesso.
+- 🧪 Prática com testes automatizados e documentação de projetos.
+- 🛠️ Experiência profissional em infraestrutura de TI, redes e suporte técnico.
+- 📚 Em estudo: C, Python e modelagem de bancos de dados.
+- 🎯 Buscando uma oportunidade de estágio em desenvolvimento de software.
 
-[LinkedIn](https://www.linkedin.com/in/vinicius-luz-7727a0255) · [E-mail](mailto:viniciuscruzst@gmail.com) · [Projetos](#projetos-em-destaque)
+---
 
-## Tecnologias e ferramentas
+## 🛠️ Tecnologias e Ferramentas
 
-- **Linguagens:** TypeScript, JavaScript e SQL
-- **Frontend:** React, Next.js, HTML, CSS, Tailwind CSS e Vite
-- **Backend e dados:** Node.js, PostgreSQL e Better Auth
-- **Testes:** Playwright, Vitest, ESLint e Lighthouse
-- **Ferramentas:** Git, GitHub, VS Code, npm e Linux
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-**Em estudo:** C, Python, Java, PHP, modelagem de bancos de dados e MySQL.
+---
 
-## Projetos em destaque
+## 📂 Portfólio e Experiência Prática
 
-### RoutePay — Enterprise Payments Platform
+🔗 *RoutePay — Enterprise Payments Platform*  
+Projeto em desenvolvimento com foco em autenticação, autorização, gestão de organizações e persistência em PostgreSQL. Ainda não realiza pagamentos reais.
 
-**Next.js · TypeScript · PostgreSQL · Better Auth · Vitest**
+👉 [Acessar repositório](https://github.com/vinicius-santos-luz/routepay)
 
-[Repositório](https://github.com/vinicius-santos-luz/routepay) · [CI](https://github.com/vinicius-santos-luz/routepay/actions/runs/52194706159)
+🔗 *KURIO — NFT Marketplace*  
+Aplicação de estudo desenvolvida com React, TypeScript e Vite, com catálogo, APIs simuladas, checkout fictício e testes end-to-end.
 
-Projeto em desenvolvimento para explorar a engenharia de uma plataforma empresarial de pagamentos com stablecoins. A implementação atual inclui:
+👉 [Acessar repositório](https://github.com/vinicius-santos-luz/jungle-nft-marketplace)
 
-- Autenticação com Google OAuth e controle de acesso no servidor.
-- Dashboard protegido, cadastro e consulta de organizações.
-- Estrutura de membros e convites, com o aceite bloqueado até a implementação da comprovação atual de titularidade do e-mail.
-- Persistência em PostgreSQL, Row-Level Security (RLS) e arquitetura de monólito modular.
+🔗 *Conexão Oportunidades*  
+Projeto acadêmico de extensão voltado à inclusão digital e ao acesso a oportunidades educacionais e profissionais. MVP publicado para demonstração e em fase de validação.
 
-**Validação:** 766 testes unitários aprovados em 26/12/2026 e 153 verificações de integração em PostgreSQL descartável em 21/12/2026. [Relatório técnico](https://github.com/vinicius-santos-luz/routepay/blob/main/docs/testing/final-validation-20261221.md).
+👉 [Acessar repositório](https://github.com/vinicius-santos-luz/conexao-oportunidades) · [Demonstração](https://conexao-oportunidades.viniciuscruzst.workers.dev/)
 
-Ainda não realiza pagamentos reais, não possui integração blockchain e não foi publicado em produção.
+---
 
-### KURIO — NFT Marketplace
+## Em constante evolução
 
-**React · TypeScript · Vite · MSW · Playwright**
+Busco aprender com projetos reais, desenvolver soluções com qualidade e evoluir como profissional na área de desenvolvimento de software.
 
-[Repositório](https://github.com/vinicius-santos-luz/jungle-nft-marketplace) · [Demonstração](https://jungle-nft-marketplace-seven.vercel.app) · [CI](https://github.com/vinicius-santos-luz/jungle-nft-marketplace/actions/runs/52378135415)
-
-Aplicação de estudo baseada em um desafio público de frontend, com catálogo, pesquisa, filtros, favoritos, carrinho e checkout fictício. Utiliza Mock Service Worker para simular APIs e Playwright para testar os fluxos de navegação.
-
-A CI valida as dependências, lint, TypeScript, build e testes end-to-end no Chromium. O projeto não realiza transações financeiras ou operações blockchain reais.
-
-### Conexão Oportunidades
-
-**Next.js · TypeScript · Tailwind CSS · Vitest · Playwright**
-
-[Repositório](https://github.com/vinicius-santos-luz/conexao-oportunidades) · [Demonstração](https://conexao-oportunidades.viniciuscruzst.workers.dev/) · [CI](https://github.com/vinicius-santos-luz/conexao-oportunidades/actions/runs/52378126390)
-
-Projeto acadêmico independente de extensão em Sistemas de Informação, voltado à inclusão digital e ao acesso de jovens de comunidades periféricas a oportunidades educacionais e profissionais.
-
-O MVP reúne um catálogo de oportunidades, busca, filtros, favoritos e guias de orientação profissional. Foi publicado como demonstração e está em fase de validação. A CI inclui testes automatizados, formatação, lint, TypeScript e auditoria de dependências.
-
-## Formação e trajetória
-
-- **Bacharelado em Sistemas de Informação** — Universidade Pitágoras Anhanguera (em andamento desde 2026).
-- **Formação técnica em Manutenção e Suporte em Informática.**
-- Experiência profissional em infraestrutura de TI, redes, suporte técnico e atendimento ao público.
-
-Tenho interesse em desenvolvimento frontend e full-stack, arquitetura de software, bancos de dados e qualidade de código.
+[LinkedIn](https://www.linkedin.com/in/vinicius-luz-7727a0255) · [E-mail](mailto:viniciuscruzst@gmail.com)
