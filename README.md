@@ -10,7 +10,7 @@ Sou estudante de Sistemas de Informação na Universidade Anhanguera e tenho for
 - 🗄️ Interesse em backend, bancos de dados relacionais, autenticação e controle de acesso.
 - 🧪 Prática com testes automatizados e documentação de projetos.
 - 🛠️ Experiência profissional em infraestrutura de TI, redes e suporte técnico.
-- 📚 Em estudo: C, Python e modelagem de bancos de dados.
+- 📚 Em estudo: Java, C, Python e modelagem de bancos de dados.
 - 🎯 Buscando uma oportunidade de estágio em desenvolvimento de software.
 
 ---
