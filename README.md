@@ -19,6 +19,7 @@ Sou estudante de Sistemas de Informação na Universidade Anhanguera e tenho for
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
@@ -55,4 +56,4 @@ Projeto acadêmico de extensão voltado à inclusão digital e ao acesso a oport
 
 Busco aprender com projetos reais, desenvolver soluções com qualidade e evoluir como profissional na área de desenvolvimento de software.
 
-[LinkedIn](https://www.linkedin.com/in/vinicius-luz-7727a0255) · [E-mail](mailto:viniciuscruzst@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/vinicius-luz-7727a0255) · [E-mail](mailto:viniciuscruzst@gmail.com) · [Instagram — Dev Fora do Loop](https://www.instagram.com/devforadoloop/)
