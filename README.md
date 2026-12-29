@@ -52,6 +52,18 @@ Projeto acadêmico de extensão voltado à inclusão digital e ao acesso a oport
 
 ---
 
+## 🏆 Hackathons
+
+- **Colosseum — Crypto World's Fair** · Outubro de 2026
+- **Dev3pack Global Hackathon** · Novembro de 2026
+
+🔗 *Arkhe*  
+Projeto desenvolvido em equipe: protocolo cross-chain para comprovação de autoria e distribuição automatizada de royalties, utilizando Solana, Ethereum e C2PA.
+
+👉 [Acessar repositório](https://github.com/Arkhe-Super/arkhe-solana)
+
+---
+
 ## 🎓 Bootcamps e Formação Complementar
 
 - **Itaú — Java com Inteligência Artificial** | DIO · Concluído
