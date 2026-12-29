@@ -52,6 +52,12 @@ Projeto acadêmico de extensão voltado à inclusão digital e ao acesso a oport
 
 ---
 
+## 🎓 Bootcamps e Formação Complementar
+
+- **Itaú — Java com Inteligência Artificial** | DIO · Concluído
+
+---
+
 ## Em constante evolução
 
 Busco aprender com projetos reais, desenvolver soluções com qualidade e evoluir como profissional na área de desenvolvimento de software.
